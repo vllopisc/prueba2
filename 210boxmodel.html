@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2.10: Modelo de Caja (Box Model)</title>
+    <link rel="stylesheet" href="210boxmodel.css">
+</head>
+
+<body>
+
+    <!-- CABECERA DE LA PÁGINA -->
+    <header class="cabecera">
+        <h1>2.10: El Modelo de Caja</h1>
+        <p>Estructura de capas, cálculo de dimensiones con box-sizing, tipos de display y desbordamiento.</p>
+    </header>
+
+    <main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- BLOQUE 1: LAS CUATRO CAPAS DEL MODELO DE CAJA -->
+        <section class="seccion">
+            <h2>1. Las 4 capas concéntricas del Modelo de Caja</h2>
+            <p>Todo elemento en HTML es una caja formada por: <strong>Contenido</strong>, <strong>Padding</strong> (relleno), <strong>Border</strong> (borde) y <strong>Margin</strong> (margen exterior).</p>
+
+            <div class="caja-capas">
+                <p>Esta caja tiene un área de contenido, un padding de 20px, un borde de 4px y un margen de 16px que la separa del resto.</p>
+            </div>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- BLOQUE 2: CONTENT-BOX VS BORDER-BOX -->
+        <section class="seccion">
+            <h2>2. Cálculo de dimensiones: content-box vs border-box</h2>
+            <p>Ambas cajas tienen asignado un <code>width: 300px</code>, <code>padding: 20px</code> y <code>border: 4px solid</code>.</p>
+
+            <!-- Comportamiento por defecto (content-box) -->
+            <div class="caja-comparativa caja-content-box">
+                <h3>content-box (Por defecto)</h3>
+                <p>El navegador suma el padding y el borde por fuera. <br><strong>Ancho total real: 348px</strong> (300 + 40 + 8).</p>
+            </div>
+
+            <!-- Solución profesional (border-box) -->
+            <div class="caja-comparativa caja-border-box">
+                <h3>border-box (Recomendado)</h3>
+                <p>El navegador comprime el contenido hacia dentro. <br><strong>Ancho total real: 300px exactos</strong>.</p>
+            </div>
+        </section>
+
+
+
+
+
+
+        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- BLOQUE 3: COMPORTAMIENTO DE RENDERIZADO (DISPLAY) -->
+<section class="seccion">
+    <h2>3. Propiedad display (Transformación de comportamiento)</h2>
+
+    <!-- A. De INLINE a BLOCK -->
+    <h3>A. Transformar Inline a Bloque (display: block)</h3>
+    <p>El enlace <code>&lt;a&gt;</code> es en línea por defecto. Al aplicarle <code>display: block</code>, pasa a comportarse como un contenedor: ocupa todo el ancho disponible, acepta dimensiones y fuerza un salto de línea.</p>
+    
+    <a href="#" class="enlace-bloque">Enlace <code>&lt;a&gt;</code> transformado en Botón Bloque (Width 100%)</a>
+
+    <!-- B. De BLOCK a INLINE -->
+    <h3>B. Transformar Bloque a Inline (display: inline)</h3>
+    <p>Las etiquetas <code>&lt;div&gt;</code> son elementos en bloque por defecto. Al aplicarles <code>display: inline</code>, pierden su salto de línea y fluyen en la misma fila junto al texto contiguo:</p>
+    
+    <div class="div-inline">Div 1 (display: inline)</div>
+    <div class="div-inline">Div 2 (display: inline)</div>
+    <span>Texto en span contiguo.</span>
+
+    <!-- C. El híbrido: INLINE-BLOCK -->
+    <h3>C. El híbrido: Inline-Block (display: inline-block)</h3>
+    <p>Combina lo mejor de ambos mundos: permite colocar elementos en horizontal (como <code>inline</code>) pero **respetando dimensiones, padding y margin completos** (como <code>block</code>):</p>
+
+    <!-- Ejemplo clásico de menú horizontal: transformando <li> y <a> -->
+    <ul class="menu-horizontal">
+        <li class="menu-horizontal__item"><a href="#" class="menu-horizontal__enlace">Inicio</a></li>
+        <li class="menu-horizontal__item"><a href="#" class="menu-horizontal__enlace">Proyectos</a></li>
+        <li class="menu-horizontal__item"><a href="#" class="menu-horizontal__enlace">Donar</a></li>
+    </ul>
+</section>
+
+
+
+
+
+
+
+
+        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- BLOQUE 4: GESTIÓN DE DESBORDAMIENTO (OVERFLOW) -->
+        <section class="seccion">
+            <h2>4. Control de desbordamiento (overflow)</h2>
+            <p>Determina qué ocurre cuando el contenido supera la altura fija de su contenedor (<code>height: 110px</code>).</p>
+
+            <!-- overflow: visible -->
+            <div class="caja-overflow overflow-visible">
+                <h4>overflow: visible</h4>
+                <p>El texto sobresale y se dibuja fuera de los límites de la caja invadiendo otros elementos.</p>
+            </div>
+
+            <!-- overflow: hidden -->
+            <div class="caja-overflow overflow-hidden">
+                <h4>overflow: hidden</h4>
+                <p>El contenido sobrante se recorta de forma limpia y queda totalmente oculto.</p>
+            </div>
+
+            <!-- overflow: scroll -->
+            <div class="caja-overflow overflow-scroll">
+                <h4>overflow: scroll</h4>
+                <p>Muestra siempre barras de desplazamiento (horizontal y vertical), independientemente de si falta espacio o no.</p>
+            </div>
+
+            <!-- overflow: auto -->
+            <div class="caja-overflow overflow-auto">
+                <h4>overflow: auto (Recomendado)</h4>
+                <p>Añade la barra de desplazamiento solo si el contenido efectivamente excede el tamaño máximo asignado.</p>
+            </div>
+        </section>
+        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+    </main>
+
+</body>
+
+</html>
